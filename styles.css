@@ -299,6 +299,16 @@ a:hover { color: var(--teal); }
 /* Team */
 .team-block { margin-top: 4.5rem; }
 .team-title { font-size: 1.6rem; margin-bottom: 1.8rem; text-align: center; }
+.team-video {
+  max-width: 480px; margin: 0 auto 2.6rem;
+  border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-lg); background: var(--navy);
+}
+.team-video video { width: 100%; display: block; aspect-ratio: 9/16; object-fit: cover; }
+.team-video-caption {
+  padding: 0.9rem 1.2rem; background: var(--white);
+  font-size: 0.88rem; font-weight: 600; text-align: center;
+}
 .team-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1.6rem;
