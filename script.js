@@ -46,18 +46,7 @@
   /* ---- Team grid ---- */
   var teamGrid = document.getElementById("team-grid");
   if (teamGrid && DATA.team && DATA.team.length) {
-    var videoCard =
-      '<div class="team-card video-card reveal">' +
-      '<div class="video-wrap">' +
-      '<video autoplay muted loop playsinline preload="metadata" aria-label="Video: therapy in action at PlayMove">' +
-      '<source src="therapist-video.mp4" type="video/mp4"></video>' +
-      '<a class="video-ig" href="https://www.instagram.com/p/DYM3B0xAVYV/" target="_blank" rel="noopener" aria-label="Watch this video on Instagram">🎥 Watch on Instagram</a>' +
-      "</div>" +
-      "<h4 class='team-name'>Therapy in action</h4>" +
-      "<p class='team-title-role'>A glimpse of a PlayMove session</p>" +
-      "<span class='team-spec'>Follow @playm_ove for more</span>" +
-      "</div>";
-    teamGrid.innerHTML = videoCard + DATA.team.map(function (m, i) {
+    teamGrid.innerHTML = DATA.team.map(function (m, i) {
       var avatarClass = AVATAR_CLASSES[i % AVATAR_CLASSES.length];
       return (
         '<article class="team-card reveal" tabindex="0" role="button" aria-expanded="false">' +
