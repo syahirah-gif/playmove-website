@@ -352,7 +352,7 @@ a:hover { color: var(--teal); }
   background: linear-gradient(120deg, #FFF3D1, #FFEDE7 55%, #E4F7F3);
   padding: 2.2rem 2.4rem 1.8rem;
 }
-.clasi-head h3 { font-size: clamp(1.3rem, 2.6vw, 1.8rem); margin: 0.4rem 0 0.8rem; }
+.clasi-head h3 { font-size: clamp(1.3rem, 2.6vw, 1.8rem); margin: 0.4rem 0 0.8rem; color: #1D1B45; }
 .clasi-hook { color: var(--ink); font-weight: 500; }
 .clasi-hook strong { color: #8F3316; }
 .clasi-body strong { color: var(--navy); }
