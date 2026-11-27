@@ -456,6 +456,26 @@ a:hover { color: var(--teal); }
 .quote figcaption { margin-top: 1rem; font-size: 0.85rem; font-weight: 600; color: var(--ink-soft); }
 .disclaimer { margin-top: 2rem; font-size: 0.8rem; text-align: center; opacity: 0.75; }
 
+/* ---------- Gallery ---------- */
+.gallery-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 200px; gap: 1.2rem;
+}
+.gallery-item {
+  border-radius: var(--radius-sm); overflow: hidden;
+  box-shadow: var(--shadow); background: var(--white);
+}
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.gallery-item:hover img { transform: scale(1.06); }
+.gallery-item.tall { grid-row: span 2; }
+.gallery-item.wide { grid-column: span 2; }
+@media (max-width: 900px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+}
+
 /* ---------- FAQ ---------- */
 .faq-list { display: grid; gap: 0.9rem; }
 .faq {
