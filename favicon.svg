@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#FFFBF2"/>
+  <g transform="translate(2,2) scale(0.44)"><path fill="#F47C5E" d="M10,4 h20 a6,6 0 0 1 6,6 c0,4 -6,4 -6,8 s6,4 6,8 a6,6 0 0 1 -6,6 h-6 c0,0 -2,6 -8,6 s-8,-6 -8,-6 h-4 a6,6 0 0 1 -6,-6 v-22 a6,6 0 0 1 6,-6 z" transform="translate(2,0)"/><circle cx="22" cy="14" r="2.2" fill="#27255E"/><circle cx="30" cy="14" r="2.2" fill="#27255E"/></g>
+  <g transform="translate(31,3) scale(0.44)"><path fill="#FBC62F" d="M4,10 a6,6 0 0 1 6,-6 h6 c0,0 2,-6 8,-6 s8,6 8,6 h4 a6,6 0 0 1 6,6 v20 a6,6 0 0 1 -6,6 h-20 a6,6 0 0 1 -6,-6 c0,-4 6,-4 6,-8 s-6,-4 -6,-8 z" transform="translate(0,8)"/><circle cx="12" cy="30" r="2.2" fill="#27255E"/><circle cx="20" cy="30" r="2.2" fill="#27255E"/></g>
+  <g transform="translate(3,32) scale(0.44)"><path fill="#F48FB1" d="M10,4 h20 a6,6 0 0 1 6,6 c0,4 -6,4 -6,8 s6,4 6,8 a6,6 0 0 1 -6,6 h-6 c0,0 -2,6 -8,6 s-8,-6 -8,-6 h-4 a6,6 0 0 1 -6,-6 v-22 a6,6 0 0 1 6,-6 z" transform="translate(2,0)"/><circle cx="22" cy="14" r="2.2" fill="#27255E"/><circle cx="30" cy="14" r="2.2" fill="#27255E"/></g>
+  <g transform="translate(33,31) scale(0.44)"><path fill="#16B39A" d="M4,10 a6,6 0 0 1 6,-6 h6 c0,0 2,-6 8,-6 s8,6 8,6 h4 a6,6 0 0 1 6,6 v20 a6,6 0 0 1 -6,6 h-20 a6,6 0 0 1 -6,-6 c0,-4 6,-4 6,-8 s-6,-4 -6,-8 z" transform="translate(0,8)"/><circle cx="12" cy="30" r="2.2" fill="#27255E"/><circle cx="20" cy="30" r="2.2" fill="#27255E"/></g>
+</svg>
