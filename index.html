@@ -106,15 +106,18 @@
     </div>
     <div class="team-block" id="team-block">
       <h3 class="team-title reveal">Meet our therapist team</h3>
-      <div class="team-video reveal" aria-label="Introduction video from our therapists">
-        <video controls preload="metadata" playsinline poster="">
-          <source src="therapist-video.mp4" type="video/mp4">
-          Your browser does not support embedded videos. You can also
-          <a href="https://www.instagram.com/p/DYM3B0xAVYV/" target="_blank" rel="noopener">watch it on Instagram</a>.
-        </video>
-        <p class="team-video-caption">A glimpse of therapy in action at PlayMove 💛 <a href="https://www.instagram.com/p/DYM3B0xAVYV/" target="_blank" rel="noopener">Watch on Instagram →</a></p>
-      </div>
       <div class="team-grid" id="team-grid">
+        <div class="team-card video-card reveal">
+          <div class="video-wrap">
+            <video autoplay muted loop playsinline preload="metadata" aria-label="Video: therapy in action at PlayMove">
+              <source src="therapist-video.mp4" type="video/mp4">
+            </video>
+            <a class="video-ig" href="https://www.instagram.com/p/DYM3B0xAVYV/" target="_blank" rel="noopener" aria-label="Watch this video on Instagram">🎥 Watch on Instagram</a>
+          </div>
+          <h4 class="team-name">Therapy in action</h4>
+          <p class="team-title-role">A glimpse of a PlayMove session</p>
+          <span class="team-spec">Follow @playm_ove for more</span>
+        </div>
         <!-- Populated from data.js -->
       </div>
     </div>
